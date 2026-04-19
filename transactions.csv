@@ -1,0 +1,79 @@
+date,description,category,amount,type
+2024-01-03,Whole Foods Market,Groceries,-124.50,expense
+2024-01-05,Netflix,Subscriptions,-15.99,expense
+2024-01-07,Salary Deposit,Income,4500.00,income
+2024-01-09,Shell Gas Station,Transport,-58.20,expense
+2024-01-11,Amazon Purchase,Shopping,-89.99,expense
+2024-01-14,Starbucks,Dining,-12.45,expense
+2024-01-15,Electricity Bill,Utilities,-95.00,expense
+2024-01-18,Chipotle,Dining,-14.75,expense
+2024-01-20,Gym Membership,Health,-49.99,expense
+2024-01-22,Spotify,Subscriptions,-9.99,expense
+2024-01-25,Freelance Payment,Income,800.00,income
+2024-01-27,Target,Shopping,-67.30,expense
+2024-01-30,Internet Bill,Utilities,-59.99,expense
+2024-02-01,Whole Foods Market,Groceries,-137.20,expense
+2024-02-04,Netflix,Subscriptions,-15.99,expense
+2024-02-07,Salary Deposit,Income,4500.00,income
+2024-02-08,Uber,Transport,-23.50,expense
+2024-02-10,Restaurant Dinner,Dining,-78.60,expense
+2024-02-13,Amazon Purchase,Shopping,-45.00,expense
+2024-02-15,Water Bill,Utilities,-35.00,expense
+2024-02-17,CVS Pharmacy,Health,-28.99,expense
+2024-02-19,Starbucks,Dining,-11.20,expense
+2024-02-21,Shell Gas Station,Transport,-62.10,expense
+2024-02-24,Spotify,Subscriptions,-9.99,expense
+2024-02-26,Bonus Payment,Income,1200.00,income
+2024-02-28,Clothing Store,Shopping,-112.50,expense
+2024-03-01,Whole Foods Market,Groceries,-119.80,expense
+2024-03-04,Netflix,Subscriptions,-15.99,expense
+2024-03-07,Salary Deposit,Income,4500.00,income
+2024-03-10,Doctor Visit,Health,-80.00,expense
+2024-03-12,Amazon Purchase,Shopping,-34.99,expense
+2024-03-15,Electricity Bill,Utilities,-102.00,expense
+2024-03-17,Chipotle,Dining,-13.90,expense
+2024-03-19,Uber,Transport,-18.75,expense
+2024-03-22,Gym Membership,Health,-49.99,expense
+2024-03-24,Spotify,Subscriptions,-9.99,expense
+2024-03-26,Freelance Payment,Income,950.00,income
+2024-03-28,Internet Bill,Utilities,-59.99,expense
+2024-03-30,Target,Shopping,-88.45,expense
+2024-04-01,Whole Foods Market,Groceries,-143.60,expense
+2024-04-03,Netflix,Subscriptions,-15.99,expense
+2024-04-07,Salary Deposit,Income,4500.00,income
+2024-04-09,Restaurant Lunch,Dining,-32.40,expense
+2024-04-11,Shell Gas Station,Transport,-55.80,expense
+2024-04-14,Amazon Purchase,Shopping,-220.00,expense
+2024-04-16,Water Bill,Utilities,-35.00,expense
+2024-04-18,Starbucks,Dining,-13.60,expense
+2024-04-20,Gym Membership,Health,-49.99,expense
+2024-04-23,Spotify,Subscriptions,-9.99,expense
+2024-04-25,Side Project Income,Income,600.00,income
+2024-04-28,Clothing Store,Shopping,-76.20,expense
+2024-04-30,Internet Bill,Utilities,-59.99,expense
+2024-05-01,Whole Foods Market,Groceries,-128.90,expense
+2024-05-04,Netflix,Subscriptions,-15.99,expense
+2024-05-07,Salary Deposit,Income,4500.00,income
+2024-05-09,Uber,Transport,-31.20,expense
+2024-05-12,Restaurant Dinner,Dining,-95.00,expense
+2024-05-15,Electricity Bill,Utilities,-88.00,expense
+2024-05-17,CVS Pharmacy,Health,-19.50,expense
+2024-05-19,Amazon Purchase,Shopping,-55.99,expense
+2024-05-22,Starbucks,Dining,-12.80,expense
+2024-05-24,Spotify,Subscriptions,-9.99,expense
+2024-05-26,Freelance Payment,Income,1100.00,income
+2024-05-28,Shell Gas Station,Transport,-60.40,expense
+2024-05-30,Target,Shopping,-92.30,expense
+2024-06-01,Whole Foods Market,Groceries,-155.20,expense
+2024-06-04,Netflix,Subscriptions,-15.99,expense
+2024-06-07,Salary Deposit,Income,4500.00,income
+2024-06-10,Doctor Visit,Health,-120.00,expense
+2024-06-12,Amazon Purchase,Shopping,-178.50,expense
+2024-06-15,Water Bill,Utilities,-35.00,expense
+2024-06-17,Restaurant Dinner,Dining,-68.90,expense
+2024-06-19,Uber,Transport,-27.60,expense
+2024-06-22,Gym Membership,Health,-49.99,expense
+2024-06-24,Spotify,Subscriptions,-9.99,expense
+2024-06-26,Bonus Payment,Income,1500.00,income
+2024-06-28,Internet Bill,Utilities,-59.99,expense
+2024-06-30,Clothing Store,Shopping,-134.80,expense
